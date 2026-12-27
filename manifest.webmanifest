@@ -1,0 +1,19 @@
+{
+ "name": "אלמרה",
+ "short_name": "אלמרה",
+ "lang": "he",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#0a1119",
+ "theme_color": "#0a1119",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
