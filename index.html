@@ -15,8 +15,8 @@
   <link rel="icon" href="./icon.png">
   <link rel="apple-touch-icon" href="./icon.png">
   <link rel="manifest" href="./manifest.webmanifest">
-  <script type="module" crossorigin src="./assets/index-BB1KohR2.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BPOTRBZq.css">
+  <script type="module" crossorigin src="./assets/index-Bu4PVfED.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BTKaxa9t.css">
 </head>
 <body data-screen="loading">
   <canvas id="view" aria-label="המשחק"></canvas>
@@ -58,6 +58,7 @@
       <button type="button" id="start" data-show="missions">משימות</button>
       <button type="button" data-show="garage">מוסך</button>
       <button type="button" data-settings>הגדרות</button>
+      <button type="button" data-full hidden>מסך מלא</button>
     </nav>
     <p class="by">פותח ע״י מתן כהן <a href="credits.html">קרדיטים ורישיונות</a></p>
     <dl>
@@ -103,7 +104,7 @@
 
   <section id="pause" class="screen panel" aria-label="עצירה">
     <h2>עצירה</h2>
-    <div class="actions"><button type="button" id="resume" class="primary">להמשיך</button><button type="button" id="restart">מההתחלה</button><button type="button" id="to-map">מפה</button><button type="button" id="to-rides" data-show="rides">להחליף רכב</button><button type="button" id="to-roam">לעולם הפתוח</button><button type="button" data-show="missions">למשימות</button><button type="button" data-show="garage">למוסך</button><button type="button" data-settings>הגדרות</button></div>
+    <div class="actions"><button type="button" id="resume" class="primary">להמשיך</button><button type="button" id="restart">מההתחלה</button><button type="button" id="to-map">מפה</button><button type="button" id="to-rides" data-show="rides">להחליף רכב</button><button type="button" id="to-roam">לעולם הפתוח</button><button type="button" data-show="missions">למשימות</button><button type="button" data-show="garage">למוסך</button><button type="button" data-settings>הגדרות</button><button type="button" data-full hidden>מסך מלא</button></div>
   </section>
 
   <section id="map" class="screen" aria-label="מפה">
@@ -123,6 +124,17 @@
   </section>
 
   <section id="result" class="screen panel" aria-label="תוצאה" aria-live="polite"></section>
+  <dialog id="full-help" aria-labelledby="full-title">
+    <h2 id="full-title">מסך מלא באייפון</h2>
+    <p>הדפדפנים באייפון משאירים תמיד את השורה שלהם. מהאייקון במסך הבית המשחק נפתח בלעדיה:</p>
+    <ol>
+      <li>לוחצים על שיתוף <svg viewBox="0 0 24 24" role="img" aria-label="ריבוע עם חץ למעלה"><path d="M8 9H5v12h14V9h-3M12 15V3M8 6.500 12 3l4 3.500"/></svg> בדפדפן</li>
+      <li>בוחרים "הוספה למסך הבית"</li>
+      <li>פותחים את אלמרה מהאייקון החדש</li>
+    </ol>
+    <p>הכסף והמכוניות נשמרים שם בנפרד מהדפדפן.</p>
+    <form method="dialog"><button class="primary">הבנתי</button></form>
+  </dialog>
   <p id="notice" role="alert"></p>
 </body>
 </html>
